@@ -1,4 +1,4 @@
-# ML Sentinel
+# ML Sentinel: An Intelligent Framework for Machine Learning Model Health Monitoring and Drift Investigation
 
 ML Sentinel monitors a milling-machine failure classifier as its operating conditions change. Adjust a sensor, score the next batch, and follow the evidence from a drift notification to the model’s performance when labels arrive. React runs the simulator and charts, Vue runs the incident explorer, and FastAPI serves both from one local address.
 
